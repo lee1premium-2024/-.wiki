@@ -1,4 +1,4 @@
-### 2023-08-07: Read along with Bard
+### 2023-08-07: Read along with Bard; Try https://colab.google
 
 * https://www.cs.put.poznan.pl/csobaniec/software/python/py-qrc.html -- Read along 80%; Estimated time: 45m.
   * [Bard][1]: Read this Python code to me? `L[1:4] = [7,8]; del L[2]`
