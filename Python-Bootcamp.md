@@ -5,9 +5,9 @@
 * https://perso.limsi.fr/pointal/_media/python:cours:mementopython3-english.pdf
 * https://pythonprinciples.com/reference/
 * https://runestone.academy/runestone/books/published/pythonds3/index.html
-* https://www.cs.put.poznan.pl/csobaniec/software/python/py-qrc.html\
-  * [Bard][1]: Read this Python code to me?
-  * [Bard][1]: Other ways in Python to do this? What's the newest way? "Square root of 2 is equal to {:.2f}".format(math.sqrt(2))
+* https://www.cs.put.poznan.pl/csobaniec/software/python/py-qrc.html
+  * [Bard][1]: Read this Python code to me? `L[1:4] = [7,8]; del L[2]`
+  * [Bard][1]: Other ways in Python to do this? What's the newest way? `"Square root of 2 is equal to {:.2f}".format(math.sqrt(2))`
 * https://www.freecodecamp.org/learn/coding-interview-prep/
 * https://www.geekinsta.com/python-3-cheat-sheet/
 * https://www.programming-idioms.org/cheatsheet/Python
