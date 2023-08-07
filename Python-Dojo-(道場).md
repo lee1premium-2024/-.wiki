@@ -1,6 +1,6 @@
 ### 2023-08-07: Read along with Bard
 
-* https://www.cs.put.poznan.pl/csobaniec/software/python/py-qrc.html
+* https://www.cs.put.poznan.pl/csobaniec/software/python/py-qrc.html -- Read along 80%; Estimated time: 45m.
   * [Bard][1]: Read this Python code to me? `L[1:4] = [7,8]; del L[2]`
   * [Bard][1]: Other ways in Python to do this? What's the newest way? `"Square root of 2 is equal to {:.2f}".format(math.sqrt(2))`
 
