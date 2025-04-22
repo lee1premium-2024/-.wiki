@@ -1,4 +1,4 @@
-### Editing Python Dojo (道場)
+### Python Dojo (道場)
 
 Reference: https://github.com/logkcal/-/tree/master/man
 
